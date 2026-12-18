@@ -1,6 +1,6 @@
 {
   "name": "@humanitzer/cli",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Humanitzer from the terminal: humanize text and check it for AI.",
   "license": "MIT",
   "type": "module",
