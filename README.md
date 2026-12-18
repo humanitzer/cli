@@ -12,6 +12,8 @@ npm install -g @humanitzer/cli
 npx @humanitzer/cli --help
 ```
 
+API and MCP access is included with the **Pro** and **Max** plans (https://humanitzer.com/pricing). On the free plan, calls fail with `plan_required` (402) and an upgrade link; once you run out of monthly words and credits they fail with `quota_exceeded` (402).
+
 ## Quickstart
 
 ```sh
