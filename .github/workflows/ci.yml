@@ -16,9 +16,6 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: ${{ matrix.node }}
-      # shortcut: until @humanitzer/sdk is on npm, build it from GitHub; drop once published
-      - name: Use SDK from GitHub if not on npm yet
-        run: npm view @humanitzer/sdk version || npm pkg set "dependencies.@humanitzer/sdk=github:humanitzer/humanitzer-js"
-      - run: npm install
+      - run: npm ci
       - run: npm test
       - run: npm run build
