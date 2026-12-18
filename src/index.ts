@@ -119,6 +119,6 @@ async function main(): Promise<void> {
 }
 
 main().catch((err: unknown) => {
-  console.error(err instanceof HumanitzerError ? `Error (${err.code}): ${err.message}` : err instanceof Error ? err.message : err);
+  console.error(err instanceof HumanitzerError ? `Error (${err.code}): ${err.message}${err.details?.upgrade_url ? `\nUpgrade: ${err.details.upgrade_url}` : ''}` : err instanceof Error ? err.message : err);
   process.exit(1);
 });
